@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Sensus — Indonesia in Numbers. Population, economy and provinces from BPS (Statistics Indonesia), 2015–2024. Fully offline.">
+<title>Sensus — Indonesia in Numbers</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#content">Skip to content</a>
+
+<header class="masthead">
+  <a class="brand" href="#overview">
+    <span class="brandmark" aria-hidden="true">S</span>
+    <span class="brandname">Sensus</span>
+    <span class="brandtag">Indonesia in Numbers</span>
+  </a>
+  <nav class="topnav" aria-label="Sections">
+    <a class="navlink" data-page="overview" href="#overview">Overview</a>
+    <a class="navlink" data-page="economy" href="#economy">Economy</a>
+    <a class="navlink" data-page="population" href="#population">Population</a>
+    <a class="navlink" data-page="provinces" href="#provinces">Provinces</a>
+    <a class="navlink" data-page="topics" href="#topics">Topics</a>
+    <a class="navlink" data-page="sources" href="#sources">Sources</a>
+  </nav>
+</header>
+
+<main id="content" class="content" tabindex="-1">
+
+  <section class="page" id="overview" aria-labelledby="overview-h">
+    <p class="eyebrow">National statistics · 2015–2024</p>
+    <h1 id="overview-h">Indonesia in Numbers</h1>
+    <p class="lede">One almanac for a country of 281.6 million people — its economy, its age, and how different its provinces are. Every figure below is from BPS, Statistics Indonesia.</p>
+    <div class="hero-figures">
+      <div class="figure"><span class="figure-label">Population</span><strong class="figure-value">281.6 million</strong><span class="figure-when">mid-2024</span></div>
+      <div class="figure"><span class="figure-label">GDP</span><strong class="figure-value">IDR 22,139 trillion</strong><span class="figure-when">2024</span></div>
+      <div class="figure"><span class="figure-label">Growth</span><strong class="figure-value">5.03%</strong><span class="figure-when">2024</span></div>
+    </div>
+    <h2 class="subhead">Key indicators</h2>
+    <p class="hint">GDP and growth show the full decade, 2015–2024. The other six cards show the two verified years, 2023–2024 — no invented history.</p>
+    <div class="cards" id="cards" role="list" aria-label="Key indicators"></div>
+  </section>
+
+  <section class="page" id="economy" aria-labelledby="economy-h">
+    <h2 id="economy-h">Economy</h2>
+    <p class="lede">Three ways to read the same decade: how much the country made, how much that is per person, and how fast it grew.</p>
+    <div class="tabs" role="tablist" aria-label="Economy series">
+      <button class="tabbtn" role="tab" aria-selected="true" data-series="gdp">GDP</button>
+      <button class="tabbtn" role="tab" aria-selected="false" data-series="percap">GDP per capita</button>
+      <button class="tabbtn" role="tab" aria-selected="false" data-series="growth">Growth</button>
+    </div>
+    <div class="chartbox" id="chart" role="img" aria-label="Economy chart"></div>
+    <p class="caption" id="chart-note"></p>
+    <h3 class="subhead">Latest figures</h3>
+    <div class="tablebox">
+      <table class="data">
+        <thead><tr><th scope="col">Indicator</th><th scope="col">2024</th><th scope="col">2023</th><th scope="col">Change</th></tr></thead>
+        <tbody id="latest-rows"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="page" id="population" aria-labelledby="population-h">
+    <h2 id="population-h">Population</h2>
+    <div class="bignum">
+      <span class="bignum-label">National population</span>
+      <strong class="bignum-value">281.6 <span class="bignum-unit">million</span></strong>
+      <span class="bignum-when">mid-2024 estimate · BPS</span>
+    </div>
+    <h3 class="subhead">Age groups · 2024</h3>
+    <div class="ages" id="ages"></div>
+    <h3 class="subhead">Largest provinces · 2024 estimates</h3>
+    <div class="tablebox">
+      <table class="data">
+        <thead><tr><th scope="col">Province</th><th scope="col">Population</th><th scope="col">Share of Indonesia</th></tr></thead>
+        <tbody id="province-rows"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="page" id="provinces" aria-labelledby="provinces-h">
+    <h2 id="provinces-h">Provinces</h2>
+    <p class="lede">Two provinces, two Indonesias. DKI Jakarta is the capital region; Highland Papua is the youngest, most remote province. The bars below are all drawn on a 0–100 scale, so 84 really means 84% of the bar.</p>
+    <div class="compare" id="compare"></div>
+    <p class="callout" id="compare-note"></p>
+  </section>
+
+  <section class="page" id="topics" aria-labelledby="topics-h">
+    <h2 id="topics-h">Topics</h2>
+    <p class="lede">Six doors into the almanac. Pick one.</p>
+    <div class="topicgrid" id="topics"></div>
+  </section>
+
+  <section class="page" id="sources" aria-labelledby="sources-h">
+    <h2 id="sources-h">Sources</h2>
+    <ul class="srclist" id="sources"></ul>
+    <p class="sourcenote"><strong>Note:</strong> Figures: BPS (Statistics Indonesia), releases through Nov 2026. Independent almanac, not affiliated with BPS.</p>
+  </section>
+
+</main>
+
+<footer class="foot">
+  <p>Sensus — Indonesia in Numbers · offline · 2015–2024 · Figures: BPS</p>
+</footer>
+
+<script src="data.js"></script>
+<script src="charts.js"></script>
+<script src="views.js"></script>
+<script src="main.js"></script>
+</body>
+</html>
